@@ -1,0 +1,8 @@
+# CoreML Models (too large for git)
+PixelWall/Resources/CoreMLModel/
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
